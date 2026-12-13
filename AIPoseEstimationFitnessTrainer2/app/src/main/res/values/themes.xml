@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AIPoseEstimationFitnessTrainer" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/fitness_green</item>
+        <item name="colorSecondary">@color/fitness_green</item>
+        <item name="colorTertiary">@color/hero_accent</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/home_text_primary</item>
+        <item name="android:windowBackground">@color/home_background</item>
+        <item name="android:statusBarColor">@color/home_background</item>
+        <item name="android:navigationBarColor">@color/home_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.AIPoseEstimationFitnessTrainer" parent="Base.Theme.AIPoseEstimationFitnessTrainer" />
+</resources>

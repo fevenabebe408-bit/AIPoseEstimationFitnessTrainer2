@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="home_background">#F5F8F5</color>
+    <color name="home_text_primary">#183229</color>
+    <color name="home_text_secondary">#687B72</color>
+    <color name="fitness_green">#217A55</color>
+    <color name="hero_accent">#D4F27A</color>
+    <color name="workout_card">#FFFFFFFF</color>
+    <color name="workout_card_border">#E1EAE3</color>
+    <color name="workout_card_selected">#E5F4E9</color>
+    <color name="workout_card_selected_border">#77B18E</color>
+    <color name="tip_background">#E8F3E9</color>
+    <color name="nutrition_purple">#6743A5</color>
+    <color name="nutrition_soft_purple">#F1EAF8</color>
+    <color name="nutrition_highlight">#F5D87A</color>
+    <color name="settings_background">#F3F6F4</color>
+    <color name="settings_icon_background">#E8F1EB</color>
+    <color name="settings_icon_tint">#64816F</color>
+</resources>
